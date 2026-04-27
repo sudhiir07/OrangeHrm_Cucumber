@@ -1,0 +1,6 @@
+activeFilters=
+eclipse.preferences.version=1
+enableProjectSpecific=true
+enableShowHook=false
+inactiveFilters=
+validationPlugins=io.cucumber.junit.Cucumber, io.cucumber.datatable.CucumberDataTableException, io.cucumber.testng.TestNGCucumberOptionsProvider$TestNGCucumberOptions

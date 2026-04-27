@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-20T23:25:12 IST" name="Suite" finished-at="2026-03-20T23:27:05 IST" duration-ms="112530">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.infinite.runner.TestRunner@6497b078]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-03-20T23:25:12 IST" name="Default test" finished-at="2026-03-20T23:27:05 IST" duration-ms="112530">
+      <class name="com.infinite.runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.infinite.runner.TestRunner@6497b078]" started-at="2026-03-20T23:25:12 IST" name="setUpClass" finished-at="2026-03-20T23:25:13 IST" duration-ms="850" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@642c6461]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.infinite.runner.TestRunner@6497b078]" started-at="2026-03-20T23:25:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-20T23:25:47 IST" duration-ms="33878" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with correct credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.infinite.runner.TestRunner@6497b078]" started-at="2026-03-20T23:25:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-20T23:27:05 IST" duration-ms="77711" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login using credentials from Excel"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[User dropdown is not clicked]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: User dropdown is not clicked
+at org.testng.Assert.fail(Assert.java:111)
+at com.infinite.pageObjects.DashboardPage.click_on_userDropdown(DashboardPage.java:59)
+at stepDefinitions.DashboardPageSteps.user_click_on_logout_from_home_page(DashboardPageSteps.java:25)
+at ✽.User logout from dashboard page(file:///C:/Users/sudheerga/Documents/bdd/src/test/resources/Features/loginPage.feature:56)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.infinite.runner.TestRunner@6497b078]" started-at="2026-03-20T23:27:05 IST" name="tearDownClass" finished-at="2026-03-20T23:27:05 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.infinite.runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Suite -->
+</testng-results>
